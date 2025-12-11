@@ -1,0 +1,9 @@
+{
+  "login_title": "Войти в Exclusive",
+  "login_subtitle": "Введите свои данные ниже",
+  "email_label": "Email",
+  "password_label": "Пароль",
+  "login_button": "Войти",
+  "no_account_text": "Нет аккаунта?",
+  "register_link": "Регистрация"
+}

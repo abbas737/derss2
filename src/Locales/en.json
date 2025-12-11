@@ -1,0 +1,9 @@
+{
+  "login_title": "Log in to Exclusive",
+  "login_subtitle": "Enter your details below",
+  "email_label": "Email",
+  "password_label": "Password",
+  "login_button": "Login",
+  "no_account_text": "Don't have an account?",
+  "register_link": "Register"
+}
