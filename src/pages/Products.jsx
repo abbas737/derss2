@@ -28,7 +28,7 @@ const Products = () => {
     }, [searchterm])
 
     return (
-        <div className={`${isDarkmodeActive ? "bg-slate-900 text-white" : "bg-white text-black"} transition-all duration-200`}>
+        <div className={`${isDarkmodeActive ? "bg-slate-900 text-white" : "bg-white text-black"} transition-all duration-100`}>
             <h1 className="m-5 text-2xl">{t("login_title")}</h1>
             <div className="w-full flex justify-center py-5">
                 <input className={`border border-zinc-300 p-3 min-w-[300px]`} placeholder="Search for any product.." type="text" value={searchterm} onChange={(e) => {
